@@ -47,21 +47,6 @@ CampusFind is a full-stack lost-and-found platform for campus communities. Stude
 - 📊 View item and user statistics
 - 🛠 Remove items and manage users from the admin dashboard
 
-## 🖼 Screenshots
-
-> Add your screenshots to a `screenshots/` folder in the repository and keep these file names (or change the paths).
-
-| Home | Login |
-|------|-------|
-| ![Home](screenshots/home.png) | ![Login](screenshots/login.png) |
-
-| Dashboard | Report an Item |
-|-----------|----------------|
-| ![Dashboard](screenshots/dashboard.png) | ![Report an Item](screenshots/report.png) |
-
-| Search | Profile |
-|--------|---------|
-| ![Search](screenshots/search.png) | ![Profile](screenshots/profile.png) |
 
 ## 🛠 Tech Stack
 
